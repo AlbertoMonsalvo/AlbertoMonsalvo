@@ -6,10 +6,6 @@
   <img width="500" height="270" alt="Imagen de perfil" src="https://github.com/user-attachments/assets/5e5455cd-b0c9-47da-804c-a3e9e70da478" />
 </div>
 
-<div align="center">
-  <img src="(https://i.pinimg.com/originals/4c/6c/a7/4c6ca7af4fe13dc16154399a0dcc95c1.gif)" alt="Mi Banner" width="100%">
-</div>
-
 <!--h1 without bottom border-->
 <div id="user-content-toc">
   <ul align="center">

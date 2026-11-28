@@ -28,27 +28,24 @@
 
 
 <!--Intro start-->
+- 📝 Hello! I’m Albert, a fourth-semester Systems Engineering student at the Universidad de la Costa (CUC) in Barranquilla, Colombia.
 
-- Hello! I’m Albert, a fourth-semester Systems Engineering student at the Universidad de la Costa (CUC) in Barranquilla, Colombia.
+I consider myself a curious, creative, cheerful, reserved, and determined person. I enjoy learning new things, exploring different fields of knowledge, and seeking experiences that foster both personal  and professional growth.
 
- I consider myself a curious, creative, cheerful, reserved, and determined person. I enjoy learning new things, exploring different fields of knowledge, and seeking experiences that foster both personal  and professional growth.
-
- My academic background and work experience span areas such as courier services, logistics, mechanics, and technology. I am interested in discovering how these areas can be integrated through data 
- analysis, innovation, and business strategies.
+My academic background and work experience span areas such as courier services, logistics, mechanics, and technology. I am interested in discovering how these areas can be integrated through data 
+analysis, innovation, and business strategies.
  
  I believe that great achievements begin with small steps and that there is always something new to learn.
 
 - 🔭 I’m currently working on **AWS, React, React Native, Nodejs, MongoDB**
 
-- 🌱 I’m currently learning **to put together multiple Hyper Beast Stack for Scalable Applications.**
+- 🌱 I’m currently learning **to put together multiple for Scalable Applications.**
 
 - ☁️ I've keen interest in cloud computing. So,I'm learning **AWS**
 
-- 📝 I regularly write articles on [Hashnode](https://1010nishant.hashnode.dev/)
+- 💬 Ask me about **AWS, react, react-native, nodejs**
 
-- 💬 Ask me about **AWS, react, react-native, nodejs, mongoDB**
-
-- 📫 Feel free to reach me out **nishantjangid6377@gmail.com**
+- 📫 Feel free to reach me out **jesusmonsalvo04@gmail.com**
 
 - 🏠 Don't hesitate to drop me a **👋** on Discord –  [1010nishant](https://discordapp.com/users/957722095381540874) my username!
 <!--Intro end-->

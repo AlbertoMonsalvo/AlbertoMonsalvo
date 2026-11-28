@@ -3,7 +3,7 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <div align="center">
-  <img width="500" height="270" alt="Imagen de perfil" src="https://github.com/user-attachments/assets/5e5455cd-b0c9-47da-804c-a3e9e70da478" />
+  <img width="500" height="270" alt="Imagen de perfil" src="[https://github.com/user-attachments/assets/5e5455cd-b0c9-47da-804c-a3e9e70da478](https://private-user-images.githubusercontent.com/286739851/722315162-5e5455cd-b0c9-47da-804c-a3c9e70da478.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTU4OTI5NDUsIm5iZiI6MTc5NTg5MjY0NSwicGF0aCI6Ii8yODY3Mzk4NTEvNzIyMzE1MTYyLTVlNTQ1NWNkLWIwYzktNDdkYS04MDRjLWEzYzllNzBkYTQ3OC5naWY_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEyOFQxOTA0MDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jN2QxOTU4ODYwNDBhZDFhZDVmMzM3ZjhiNmI2OTAwNDExYjVlN2IyNGIyNmY3MzU2MDViZmQ0ODE3ZDY5M2JlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZnaWYifQ.kUaRBen63j-8BQpDpsQLRNMS2nwiljgyh8YRVe5FjS8)" />
 </div>
 
 <!--h1 without bottom border-->

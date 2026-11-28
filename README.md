@@ -28,6 +28,16 @@
 
 
 <!--Intro start-->
+
+- Hello! I’m Albert, a fourth-semester Systems Engineering student at the Universidad de la Costa (CUC) in Barranquilla, Colombia.
+
+ I consider myself a curious, creative, cheerful, reserved, and determined person. I enjoy learning new things, exploring different fields of knowledge, and seeking experiences that foster both personal  and professional growth.
+
+ My academic background and work experience span areas such as courier services, logistics, mechanics, and technology. I am interested in discovering how these areas can be integrated through data 
+ analysis, innovation, and business strategies.
+ 
+ I believe that great achievements begin with small steps and that there is always something new to learn.
+
 - 🔭 I’m currently working on **AWS, React, React Native, Nodejs, MongoDB**
 
 - 🌱 I’m currently learning **to put together multiple Hyper Beast Stack for Scalable Applications.**
